@@ -1,1 +1,0 @@
-More information about the daemon, its features and setup instructions are coming soon.
